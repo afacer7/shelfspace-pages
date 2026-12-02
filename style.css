@@ -1,0 +1,80 @@
+:root {
+  --bg: #F5EFE6;
+  --surface: #FFFDF9;
+  --border: #E4DACB;
+  --text: #2A211C;
+  --muted: #5E5248;
+  --accent: #56632A;
+  --second: #6B4A3A;
+  --masthead: #56632A;
+  --on-masthead: #FAF8EE;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1C1B16;
+    --surface: #26251E;
+    --border: #3A382E;
+    --text: #EFEBE2;
+    --muted: #C4BFB2;
+    --accent: #A9AC80;
+    --second: #D7B29E;
+    --masthead: #3A3D26;
+    --on-masthead: #F2EEE4;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.55 -apple-system, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+header {
+  background: var(--masthead);
+  color: var(--on-masthead);
+  padding: 28px 20px 32px;
+  border-radius: 0 0 20px 20px;
+}
+header .wrap { max-width: 720px; margin: 0 auto; }
+header .brand {
+  font-family: Georgia, "Iowan Old Style", serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-size: 15px;
+  opacity: 0.85;
+  text-decoration: none;
+  color: inherit;
+}
+header h1 { margin: 6px 0 0; font-size: 28px; line-height: 1.2; }
+header p { margin: 6px 0 0; color: inherit; opacity: 0.85; font-size: 14px; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+h2 {
+  margin: 32px 0 8px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--second);
+}
+p, li { color: var(--text); }
+.lead { font-size: 18px; }
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
+a { color: var(--accent); }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 4px 16px;
+  margin: 12px 0;
+}
+.card dl { margin: 0; }
+.card .row { padding: 12px 0; border-top: 1px solid var(--border); }
+.card .row:first-child { border-top: 0; }
+.card dt { font-weight: 600; }
+.card dd { margin: 2px 0 0; color: var(--muted); font-size: 15px; }
+.card dd.why { color: var(--text); }
+.card dd.why::before { content: "Why: "; font-weight: 600; color: var(--muted); }
+.links a { display: block; padding: 14px 0; border-top: 1px solid var(--border); font-weight: 600; text-decoration: none; }
+.links a:first-child { border-top: 0; }
+footer { max-width: 720px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 13px; }
